@@ -1,8 +1,8 @@
 {
-  "version": "0.74.0",
-  "updated": "2026-11-28",
+  "version": "0.75.0",
+  "updated": "2026-12-05",
   "hash": {
-    "x86_64-linux": "sha256-n916x2KGgf6a6a6jr+Nk1YSQwbiW8iQvGwQlLyPsh6I=",
-    "aarch64-linux": "sha256-a5xODa1jHrqz597I3UNsNA4BgN147Y/a3JMbwNmDrvw="
+    "x86_64-linux": "sha256-32/xgrbqCNlEDlsd+l3mxGBuJ8UOn/eg+iBcDPa4R/U=",
+    "aarch64-linux": "sha256-88ThTtpgT/mqbhFyzV58lgYPFlwlPRGD+HMmu4TeBdI="
   }
 }
