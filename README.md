@@ -18,7 +18,7 @@ See the [website](https://xmcl.app) and the [upstream repository](https://github
 
 | Ref | `x86_64-linux` | `aarch64-linux` | Updated |
 | --- | :---: | :---: | --- |
-| [`v0.76.0`](https://github.com/Voxelum/x-minecraft-launcher/releases/tag/v0.76.0) | ✅ [`O1Y2sTd6…`](https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.76.0/app-0.76.0-linux.asar.gz) | ✅ [`AxDlUSjB…`](https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.76.0/app-0.76.0-linux-arm64.asar.gz) | 2026-12-10 |
+| [`v0.77.2`](https://github.com/Voxelum/x-minecraft-launcher/releases/tag/v0.77.2) | ✅ [`qhasBS4t…`](https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.77.2/app-0.77.2-linux.asar.gz) | ✅ [`ykRXgUk3…`](https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.77.2/app-0.77.2-linux-arm64.asar.gz) | 2026-12-14 |
 
 <!-- END PACKAGED -->
 
